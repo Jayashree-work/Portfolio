@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jayashree S — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <div class="bg-orb orb1"></div>
+      <div class="bg-orb orb2"></div>
+      <div class="bg-orb orb3"></div>
+      <div class="bg-grid"></div>
+      <div class="bg-grain"></div>
+    </div>
+
+    <div class="shell">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-inner">
+          <div class="avatar"><span>JS</span></div>
+          <!-- <div class="avatar" width="120" height="120">
+            <span
+              ><img src="./image/JAYA ID IMAGE.jpg" alt="Jayashree S"
+            /></span>
+          </div> -->
+          <h1 class="s-name">Jayashree S</h1>
+          <p class="s-role">Full Stack Developer</p>
+          <p class="s-sub">ECE Student · 2026</p>
+          <div class="s-divider"></div>
+
+          <nav class="sidenav">
+            <button class="snav" onclick="show('about')" data-id="about">
+              <span class="snav-num">01</span><span>About</span>
+            </button>
+            <button class="snav" onclick="show('skills')" data-id="skills">
+              <span class="snav-num">02</span><span>Skills</span>
+            </button>
+            <button
+              class="snav"
+              onclick="show('internships')"
+              data-id="internships">
+              <span class="snav-num">03</span><span>Internships</span>
+            </button>
+            <button class="snav" onclick="show('projects')" data-id="projects">
+              <span class="snav-num">04</span><span>Projects</span>
+            </button>
+            <button
+              class="snav"
+              onclick="show('education')"
+              data-id="education">
+              <span class="snav-num">05</span><span>Education</span>
+            </button>
+            <button class="snav" onclick="show('contact')" data-id="contact">
+              <span class="snav-num">06</span><span>Contact</span>
+            </button>
+          </nav>
+
+          <div class="s-links">
+            <a
+              href="mailto:jayashree1732004@gmail.com"
+              class="s-link"
+              title="Email"
+              >✉</a
+            >
+            <a
+              href="https://linkedin.com/in/jayashree17"
+              class="s-link"
+              target="_blank"
+              title="LinkedIn"
+              >in</a
+            >
+            <a href="tel:+916374784824" class="s-link" title="Call">✆</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MOBILE TOP NAV -->
+      <div class="topbar">
+        <span class="topbar-brand">Jayashree S</span>
+        <div class="topbar-tabs">
+          <button class="ttab" onclick="show('about')" data-id="about">
+            About
+          </button>
+          <button class="ttab" onclick="show('skills')" data-id="skills">
+            Skills
+          </button>
+          <button
+            class="ttab"
+            onclick="show('internships')"
+            data-id="internships">
+            Internships
+          </button>
+          <button class="ttab" onclick="show('projects')" data-id="projects">
+            Projects
+          </button>
+          <button class="ttab" onclick="show('education')" data-id="education">
+            Education
+          </button>
+          <button class="ttab" onclick="show('contact')" data-id="contact">
+            Contact
+          </button>
+        </div>
+      </div>
+
+      <!-- MAIN CONTENT -->
+      <main class="main">
+        <!-- ▸ ABOUT -->
+        <section id="about" class="pane active">
+          <header class="pane-hd">
+            <span class="pane-eyebrow">01 — Introduction</span>
+            <h2 class="pane-title">About Me</h2>
+          </header>
+
+          <p class="about-lead">
+            I'm an
+            <strong>Electronics &amp; Communication Engineering</strong> student
+            at Panimalar Engineering College, Chennai — graduating in 2026 with
+            a CGPA of <strong>8.92</strong>. I design and build full-stack web
+            applications, with a particular interest in real-time systems and
+            clean user interfaces.
+          </p>
+          <p class="about-body">
+            Through internships at RSPM Pvt Ltd and CORIZO (Wipro), I've shipped
+            production code — including a live RFID-based security dashboard for
+            Hyundai. I bring both hardware awareness from my ECE background and
+            software rigour from hands-on full-stack development.
+          </p>
+
+          <div class="stat-row">
+            <div class="stat-card">
+              <span class="stat-n">8.92</span>
+              <span class="stat-l">CGPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-n">2</span>
+              <span class="stat-l">Internships</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-n">4+</span>
+              <span class="stat-l">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-n">8+</span>
+              <span class="stat-l">Technologies</span>
+            </div>
+          </div>
+
+          <div class="chip-row">
+            <a class="chip" href="tel:+916374784824"
+              ><span>📞</span>+91-6374784824</a
+            >
+            <a class="chip" href="mailto:jayashree1732004@gmail.com"
+              ><span>✉</span>jayashree1732004@gmail.com</a
+            >
+            <a
+              class="chip"
+              href="https://linkedin.com/in/jayashree17"
+              target="_blank"
+              ><span>🔗</span>linkedin.com/in/jayashree17</a
+            >
+            <span class="chip"><span>📍</span>Chennai, Tamil Nadu</span>
+          </div>
+
+          <div class="cta-row">
+            <button class="btn-primary" onclick="show('internships')">
+              View Experience →
+            </button>
+            <button class="btn-outline" onclick="show('contact')">
+              Get in Touch
+            </button>
+          </div>
+        </section>
+
+        <!-- ▸ SKILLS -->
+        <section id="skills" class="pane">
+          <header class="pane-hd">
+            <span class="pane-eyebrow">02 — Expertise</span>
+            <h2 class="pane-title">Technical Skills</h2>
+          </header>
+
+          <div class="skills-grid">
+            <div class="sk-block">
+              <h3 class="sk-cat">Languages</h3>
+              <div class="sk-row">
+                <div class="sk-info">
+                  <span>Core Java</span><span>72%</span>
+                </div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="72"></div>
+                </div>
+              </div>
+              <div class="sk-row">
+                <div class="sk-info"><span>SQL</span><span>68%</span></div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="68"></div>
+                </div>
+              </div>
+              <div class="sk-row">
+                <div class="sk-info">
+                  <span>JavaScript</span><span>75%</span>
+                </div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="75"></div>
+                </div>
+              </div>
+            </div>
+            <div class="sk-block">
+              <h3 class="sk-cat">Frontend</h3>
+              <div class="sk-row">
+                <div class="sk-info">
+                  <span>HTML &amp; CSS</span><span>88%</span>
+                </div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="88"></div>
+                </div>
+              </div>
+              <div class="sk-row">
+                <div class="sk-info">
+                  <span>Bootstrap</span><span>80%</span>
+                </div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="80"></div>
+                </div>
+              </div>
+              <div class="sk-row">
+                <div class="sk-info"><span>React.js</span><span>70%</span></div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="70"></div>
+                </div>
+              </div>
+            </div>
+            <div class="sk-block">
+              <h3 class="sk-cat">Backend</h3>
+              <div class="sk-row">
+                <div class="sk-info"><span>Node.js</span><span>65%</span></div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="65"></div>
+                </div>
+              </div>
+              <div class="sk-row">
+                <div class="sk-info">
+                  <span>Express.js</span><span>62%</span>
+                </div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="62"></div>
+                </div>
+              </div>
+              <div class="sk-row">
+                <div class="sk-info"><span>MySQL</span><span>65%</span></div>
+                <div class="sk-track">
+                  <div class="sk-fill" data-w="65"></div>
+                </div>
+              </div>
+            </div>
+            <div class="sk-block">
+              <h3 class="sk-cat">Tools</h3>
+              <div class="tool-grid">
+                <span class="tool-pill">Eclipse</span>
+                <span class="tool-pill">VS Code</span>
+                <span class="tool-pill">MATLAB 2014a</span>
+                <span class="tool-pill">KNIME</span>
+                <span class="tool-pill">Git</span>
+                <span class="tool-pill">MySQL Workbench</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ▸ INTERNSHIPS -->
+        <section id="internships" class="pane">
+          <header class="pane-hd">
+            <span class="pane-eyebrow">03 — Experience</span>
+            <h2 class="pane-title">Internships</h2>
+          </header>
+
+          <div class="exp-list">
+            <article class="exp-card">
+              <div class="exp-aside">
+                <div class="exp-dot pulse"></div>
+                <div class="exp-spine"></div>
+              </div>
+              <div class="exp-body">
+                <div class="exp-meta">
+                  <div>
+                    <h3 class="exp-title">Full Stack Intern</h3>
+                    <p class="exp-org">RSPM Pvt Ltd — RFID Solutions</p>
+                  </div>
+                  <span class="ebadge green">Latest</span>
+                </div>
+                <p class="exp-period">Dec 2025 – Mar 2026 · 4 months</p>
+                <p class="exp-desc">
+                  3 months of structured full-stack training followed by 1 month
+                  on a live production project — building real infrastructure
+                  for Hyundai's gate security system.
+                </p>
+                <div class="exp-highlight">
+                  <span class="eh-bar"></span>
+                  <div>
+                    <strong>Live: Hyundai Gate Security System</strong>
+                    <p>
+                      Real-time web app to monitor gate entries/exits, detect
+                      faults, and flag invalid RFID data with a security
+                      dashboard.
+                    </p>
+                  </div>
+                </div>
+                <div class="etag-row">
+                  <span class="etag">React.js</span
+                  ><span class="etag">Node.js</span
+                  ><span class="etag">Express.js</span
+                  ><span class="etag">MySQL</span
+                  ><span class="etag">Bootstrap</span
+                  ><span class="etag">RFID</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-aside">
+                <div class="exp-dot"></div>
+                <div class="exp-spine"></div>
+              </div>
+              <div class="exp-body">
+                <div class="exp-meta">
+                  <div>
+                    <h3 class="exp-title">Web Development Intern</h3>
+                    <p class="exp-org">CORIZO · Powered by Wipro</p>
+                  </div>
+                  <span class="ebadge blue">Completed</span>
+                </div>
+                <p class="exp-period">2024</p>
+                <p class="exp-desc">
+                  Built a collaborative CRUD application using HTML, CSS, and
+                  JavaScript. Led frontend development — UI layout,
+                  interactions, and local storage integration.
+                </p>
+                <div class="etag-row">
+                  <span class="etag">HTML</span><span class="etag">CSS</span
+                  ><span class="etag">JavaScript</span
+                  ><span class="etag">CRUD</span
+                  ><span class="etag">Local Storage</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ▸ PROJECTS -->
+        <section id="projects" class="pane">
+          <header class="pane-hd">
+            <span class="pane-eyebrow">04 — Work</span>
+            <h2 class="pane-title">Projects</h2>
+          </header>
+
+          <div class="proj-grid">
+            <div class="proj-card span2">
+              <div class="proj-head">
+                <span class="proj-num">01</span>
+                <span class="pbadge green">Live</span>
+              </div>
+              <h3 class="proj-title">Hyundai Gate Security System</h3>
+              <p class="proj-where">RSPM Pvt Ltd · 2026</p>
+              <p class="proj-desc">
+                Production dashboard for monitoring RFID gate activity at
+                Hyundai. Real-time entry/exit tracking, fault detection, and
+                invalid data alerts for security teams.
+              </p>
+              <div class="etag-row">
+                <span class="etag">React.js</span
+                ><span class="etag">Node.js</span
+                ><span class="etag">Express.js</span
+                ><span class="etag">MySQL</span><span class="etag">RFID</span>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-head">
+                <span class="proj-num">02</span>
+                <span class="pbadge blue">Team</span>
+              </div>
+              <h3 class="proj-title">CRUD Web Application</h3>
+              <p class="proj-where">Corizo · 2024</p>
+              <p class="proj-desc">
+                Full CRUD app with local storage persistence. Led frontend
+                layout and interaction design in a team setting.
+              </p>
+              <div class="etag-row">
+                <span class="etag">HTML</span><span class="etag">CSS</span
+                ><span class="etag">JavaScript</span>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-head">
+                <span class="proj-num">03</span>
+                <span class="pbadge amber">Research</span>
+              </div>
+              <h3 class="proj-title">Smart Date Drug Alert</h3>
+              <p class="proj-where">PECTEAM 2025</p>
+              <p class="proj-desc">
+                System to track drug expiry and validity. Presented as
+                IEEE-style paper at PECTEAM 2025 national symposium.
+              </p>
+              <div class="etag-row">
+                <span class="etag">IoT</span
+                ><span class="etag">Healthcare</span>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-head">
+                <span class="proj-num">04</span>
+                <span class="pbadge gray">Hardware</span>
+              </div>
+              <h3 class="proj-title">EMF Detector</h3>
+              <p class="proj-where">IEEE Project Expo · 2023</p>
+              <p class="proj-desc">
+                EMF detector to measure electromagnetic field levels for safety
+                assessment of electrical equipment.
+              </p>
+              <div class="etag-row">
+                <span class="etag">ECE</span><span class="etag">Hardware</span
+                ><span class="etag">IEEE</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ▸ EDUCATION -->
+        <section id="education" class="pane">
+          <header class="pane-hd">
+            <span class="pane-eyebrow">05 — Background</span>
+            <h2 class="pane-title">Education</h2>
+          </header>
+
+          <div class="edu-timeline">
+            <div class="edu-item current">
+              <div class="edu-mark"><div class="edu-dot"></div></div>
+              <div class="edu-card">
+                <span class="edu-yr">2022 – 2026</span>
+                <h3 class="edu-deg">
+                  B.E. Electronics &amp; Communication Engineering
+                </h3>
+                <p class="edu-sch">Panimalar Engineering College, Chennai</p>
+                <span class="edu-score">CGPA 8.92</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-mark"><div class="edu-dot"></div></div>
+              <div class="edu-card">
+                <span class="edu-yr">2021 – 2022</span>
+                <h3 class="edu-deg">Higher Secondary — CSC Group</h3>
+                <p class="edu-sch">
+                  Thalapathy K Vinayagam Matric Hr Sec School
+                </p>
+                <span class="edu-score">90.6%</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-mark"><div class="edu-dot"></div></div>
+              <div class="edu-card">
+                <span class="edu-yr">2019 – 2020</span>
+                <h3 class="edu-deg">Secondary School Certificate</h3>
+                <p class="edu-sch">
+                  Thalapathy K Vinayagam Matric Hr Sec School
+                </p>
+                <span class="edu-score">92.8%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-wrap">
+            <h3 class="cert-heading">Certifications &amp; Workshops</h3>
+            <div class="cert-card">
+              <div class="cert-hex">⬡</div>
+              <div class="cert-info">
+                <p class="cert-name">Learn Machine Learning with KNIME</p>
+                <p class="cert-org">
+                  National Small Industries Corporation Limited · 2023
+                </p>
+                <p class="cert-desc">
+                  Hands-on no-code ML workflows — predictive model building and
+                  evaluation using KNIME Analytics Platform.
+                </p>
+              </div>
+              <span class="ebadge blue">Workshop</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ▸ CONTACT -->
+        <section id="contact" class="pane">
+          <header class="pane-hd">
+            <span class="pane-eyebrow">06 — Reach Out</span>
+            <h2 class="pane-title">Contact</h2>
+          </header>
+
+          <p class="contact-intro">
+            Open to full-time roles, internships, and collaborations. I'm
+            currently in my final year and actively exploring opportunities
+            graduating June 2026.
+          </p>
+
+          <div class="contact-grid">
+            <a class="ccard" href="tel:+916374784824">
+              <span class="cc-icon">📞</span>
+              <span class="cc-label">Phone</span>
+              <span class="cc-val">+91-6374784824</span>
+            </a>
+            <a class="ccard" href="mailto:jayashree1732004@gmail.com">
+              <span class="cc-icon">✉</span>
+              <span class="cc-label">Email</span>
+              <span class="cc-val">jayashree1732004@gmail.com</span>
+            </a>
+            <a
+              class="ccard"
+              href="https://linkedin.com/in/jayashree17"
+              target="_blank">
+              <span class="cc-icon">🔗</span>
+              <span class="cc-label">LinkedIn</span>
+              <span class="cc-val">linkedin.com/in/jayashree17</span>
+            </a>
+            <div class="ccard">
+              <span class="cc-icon">📍</span>
+              <span class="cc-label">Location</span>
+              <span class="cc-val">Chennai, Tamil Nadu</span>
+            </div>
+          </div>
+
+          <div class="avail-bar">
+            <span class="avail-dot"></span>
+            Available for opportunities · Graduating June 2026
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const PANE_IDS = [
+        "about",
+        "skills",
+        "internships",
+        "projects",
+        "education",
+        "contact",
+      ];
+      function show(id) {
+        document
+          .querySelectorAll(".pane")
+          .forEach((p) => p.classList.remove("active"));
+        document.getElementById(id).classList.add("active");
+        document
+          .querySelectorAll("[data-id]")
+          .forEach((b) => b.classList.toggle("active", b.dataset.id === id));
+        if (id === "skills") {
+          setTimeout(() => {
+            document.querySelectorAll(".sk-fill").forEach((el) => {
+              el.style.width = el.dataset.w + "%";
+            });
+          }, 120);
+        }
+      }
+      // Set initial active state
+      document
+        .querySelectorAll('[data-id="about"]')
+        .forEach((b) => b.classList.add("active"));
+    </script>
+  </body>
+</html>
